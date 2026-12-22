@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --color-bonzz-ink: #0a1f44;
+  --color-bonzz-body: #334c73;
+  --color-bonzz-muted: #556f96;
+  --color-bonzz-blue: #0057ff;
+  --color-bonzz-blue-dark: #0043cc;
+  --color-bonzz-sky: #00a3ff;
+  --color-bonzz-ice: #f4f8ff;
+  --color-bonzz-tint: #eaf3ff;
+  --color-bonzz-line: #d6e4fa;
+}
+
+:root {
+  color-scheme: light;
+  --bg-canvas: #ffffff;
+  --bg-surface: rgba(255, 255, 255, 0.86);
+  --border-hairline: #d6e4fa;
+  --ink-primary: #0a1f44;
+  --ink-secondary: #334c73;
+  --accent-primary: #0057ff;
+}
+
+html,
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+  overflow-x: clip;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-display {
+  font-family: var(--font-display);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.bonzz-grid-pattern {
+  background-image:
+    linear-gradient(to right, rgba(0, 87, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 87, 255, 0.045) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.bonzz-frost {
+  background-color: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+.bonzz-frost-strong {
+  background-color: rgba(255, 255, 255, 0.91);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+@keyframes bonzz-float {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -10px, 0);
+  }
+}
+
+@keyframes bonzz-spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-bonzz-float {
+  animation: bonzz-float 8s ease-in-out infinite;
+}
+
+.animate-bonzz-spin-slow {
+  animation: bonzz-spin-slow 28s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-bonzz-float,
+  .animate-bonzz-spin-slow {
+    animation: none;
+  }
+}

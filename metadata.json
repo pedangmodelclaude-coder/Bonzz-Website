@@ -1,0 +1,6 @@
+{
+  "name": "Bonzz Website",
+  "description": "Portal web resmi Bonzz Website untuk memperkenalkan, mendokumentasikan, dan merilis aplikasi-aplikasi mendatang buatan Bonzz.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
