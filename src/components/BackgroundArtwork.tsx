@@ -1,7 +1,7 @@
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { useState } from 'react';
 
-const BACKGROUND_IMAGE_URL = '/assets/aistudio/file_00000000717c8211af452fa43df9afb4_2865029f.png';
+const BACKGROUND_IMAGE_URL = `${import.meta.env.BASE_URL}assets/aistudio/file_00000000717c8211af452fa43df9afb4_2865029f.png`;
 
 export function BackgroundArtwork() {
   const [imageError, setImageError] = useState(false);
